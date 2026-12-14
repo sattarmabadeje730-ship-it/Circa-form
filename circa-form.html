@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>CIRCA FORM — Design That Lives Beyond Time</title>
+    <meta
+      name="claude:search"
+      content="Multi-page luxury furniture and interior design website for the fictional brand CIRCA FORM. Browse and filter a collection, open quick views and product pages, add items to a cart, read the story and journal, and use the contact form. Warm ivory, charcoal and bronze editorial look with GSAP animation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="hd">
+      <a class="logo" href="#home" aria-label="CIRCA FORM home">CIRCA FORM</a>
+      <nav id="nv">
+        <a href="#home">Home</a><a href="#collection">Collection</a
+        ><a href="#story">Our Story</a><a href="#journal">Journal</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <div class="hr">
+        <button class="bag" id="bagb" aria-label="Open cart">
+          Cart <b id="cc">0</b></button
+        ><button class="bur" id="bur" aria-label="Menu"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="app"></main>
+    <footer>
+      <div class="w">
+        <div class="fg">
+          <div>
+            <div class="logo">CIRCA FORM</div>
+            <p class="sm" style="margin-top: 14px">
+              Design That Lives Beyond Time.
+            </p>
+          </div>
+          <div>
+            <a href="#collection">Collection</a><a href="#story">Our Story</a
+            ><a href="#journal">Journal</a>
+          </div>
+          <div>
+            <a href="#contact">Showroom</a><a href="#contact">Contact</a
+            ><a href="mailto:studio@circaform.example">Email</a>
+          </div>
+          <div>
+            <a href="#contact">Instagram</a><a href="#contact">Pinterest</a
+            ><a href="#contact">LinkedIn</a>
+          </div>
+        </div>
+        <p class="sm">
+          © 2026 CIRCA FORM. A fictional brand; no orders, payments or
+          subscriptions are processed on this site.
+        </p>
+      </div>
+    </footer>
+    <div class="ov" id="ov"></div>
+    <div class="mdl" id="mdl"></div>
+    <aside class="dr" id="dr" aria-label="Cart">
+      <div style="display: flex; justify-content: space-between">
+        <h3>Your cart</h3>
+        <button id="dx" aria-label="Close cart">Close</button>
+      </div>
+      <div class="items" id="items"></div>
+      <div id="tot"></div>
+    </aside>
+    <div id="toast" role="status"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
